@@ -8,13 +8,13 @@ Welcome to the 2022-group1-E-Commerce-Portal wiki!
 
 3. SCA: python safety check - find known security vulnerabilities in the python application
 
-4. sAST : bandit check for common security issues in source codes
+4. SAST : bandit check for common security issues in source codes
 
 5. Container scan: Dockle report 
 
 Dockle has identified the potential vulnerabilities for us in this report. 
 we observed fatal and warning errors in the report
-1.  
+#Fatal error
 "code": "CIS-DI-0010",
       "title": "Do not store credential in environment variables/files",
       "level": "FATAL",
@@ -23,7 +23,7 @@ we observed fatal and warning errors in the report
 		
 This is a false positive as the codes contain keyword such as key. we have variables that is named key so we have updated it. 
 
-2.
+#Warning error
       "code": "CIS-DI-0001",
       "title": "Create a user for the container",
       "level": "WARN",
