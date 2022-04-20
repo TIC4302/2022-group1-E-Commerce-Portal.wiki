@@ -1,5 +1,17 @@
 Welcome to the 2022-group1-E-Commerce-Portal wiki!
 
+![image](https://user-images.githubusercontent.com/4710770/164214503-b9ab9fa7-7071-418e-b702-3ae1faad5b79.png)
+
+1. Secret scan: scan repo for serets.
+
+2. Build : This command builds images in the docker-compose. yml file. The job of the build command is to get the images ready to create containers
+
+3. SCA: python safety check - find known security vulnerabilities in the python application
+
+4. sAST : bandit check for common security issues in source codes
+
+5. Container scan: Dockle report 
+
 Dockle has identified the potential vulnerabilities for us in this report. 
 we observed fatal and warning errors in the report
 1.  
