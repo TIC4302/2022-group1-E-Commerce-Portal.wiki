@@ -26,7 +26,7 @@ We have observed fatal and warning errors in the report
       "alerts": [
         "Last user should not be root"
 
-**we have fixed this in dockerfile by adding a user as shown in the image below. **
+**Fix: We have fixed this in dockerfile by adding a user as shown in the image below. **
 
 ![image](https://user-images.githubusercontent.com/4710770/164214209-cd9c4da4-0590-46de-8d98-ca61b93d95a4.png)
 
