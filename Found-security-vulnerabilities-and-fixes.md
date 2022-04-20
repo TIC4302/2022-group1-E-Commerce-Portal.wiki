@@ -5,7 +5,7 @@ Dockle has identified the potential vulnerabilities for us in this report.
 `The original dockle scan report`
 ![image](https://user-images.githubusercontent.com/4710770/164220595-1d39b810-8ac7-4f9e-8348-51ba45ce146d.png)
 
-The dockle scan report after fixes
+`The dockle scan report after fixes`
 ![image](https://user-images.githubusercontent.com/4710770/164220750-b248f2d2-ec34-41df-8f80-f8d407e5491a.png)
 
 We have observed fatal and warning errors in the report
