@@ -33,3 +33,11 @@ This is a false positive as the codes contain keyword such as key. we have varia
 we have fixed this in dockerfile by adding a user. 
 
 ![image](https://user-images.githubusercontent.com/4710770/164214209-cd9c4da4-0590-46de-8d98-ca61b93d95a4.png)
+
+
+5. Deploy : deply job is for deploying our codes to dockerhub
+we have also set our secrets in our github repo and link to dockerhub 
+
+
+6. DAST : Owasp ZAP scan 
+A GitHub Action for running the OWASP ZAP Full Scan to perform Dynamic Application Security Testing (DAST).
