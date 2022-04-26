@@ -27,9 +27,6 @@ We have observed both fatal and warning errors in the report.
 		
 **Fix: This is a false positive as the codes contain keywords such as _key_. We have variables that are named _key_ so we have updated it. ** 
 
-Besides that, we have excluded secret scan in the database folder, as the backend database contains some sensitive password hash. However, the secret scan still found some false-positive results from the HTML code.
-
-
 `Warning error`
 
       "code": "CIS-DI-0001",
