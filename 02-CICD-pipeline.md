@@ -4,6 +4,7 @@ The workflow of the CICD pipeline
 ![image](https://user-images.githubusercontent.com/4710770/164214503-b9ab9fa7-7071-418e-b702-3ae1faad5b79.png)
 
 1. Secret scan: Scan repo for secrets. 
+**We have excluded secret scan in the database folder, as the backend database contains some sensitive password hash.**
 
 2. Build: This command builds images in the docker-compose. yml file. The job of the build command is to get the images ready to create containers.
 
